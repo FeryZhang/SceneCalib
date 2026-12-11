@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenecalib"
+version = "1.0.0"
+description = "Scenario-stratified benchmark for calibration-set selection in INT8 post-training quantization of edge perception models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Fengyuan Zhang", email = "fz2240@nyu.edu" },
+  { name = "Wenbin Shang" },
+]
+keywords = ["post-training quantization", "calibration", "INT8", "object detection", "edge AI", "ONNX Runtime", "benchmark"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+  "onnx>=1.15",
+  "onnxruntime>=1.17",
+]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "matplotlib>=3.7"]
+
+[project.scripts]
+scenecalib = "scenecalib.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scenecalib*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

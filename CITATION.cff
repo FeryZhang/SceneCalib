@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use SceneCalib or Scenario-Balanced Calibration, please cite it as below."
+type: software
+title: "SceneCalib: A Scenario-Stratified Benchmark for Calibration-Set Selection in INT8 Post-Training Quantization of Edge Perception Models"
+version: 1.0.0
+date-released: "2026-12-10"
+license: MIT
+authors:
+  - family-names: Zhang
+    given-names: Fengyuan
+    affiliation: New York University
+    email: fz2240@nyu.edu
+  - family-names: Shang
+    given-names: Wenbin
+    affiliation: University of Glasgow
+keywords:
+  - post-training quantization
+  - calibration data selection
+  - INT8 inference
+  - object detection
+  - edge perception
+  - benchmark
+preferred-citation:
+  type: article
+  title: "Scenario-Balanced Calibration for Post-Training Quantization of Edge Perception Models"
+  authors:
+    - family-names: Zhang
+      given-names: Fengyuan
+      affiliation: New York University
+    - family-names: Shang
+      given-names: Wenbin
+      affiliation: University of Glasgow
+  year: 2026
+  status: preprint

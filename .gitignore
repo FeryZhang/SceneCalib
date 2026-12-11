@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Benchmark caches, downloaded data and models (see scripts/download_data.sh)
+.cache/
+data/
+models/
+*.onnx
+runs/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
